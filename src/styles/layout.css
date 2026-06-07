@@ -1,0 +1,12 @@
+.app-container {
+  background-color: var(--color-background-tertiary);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-content {
+  display: flex;
+  height: calc(100vh - 120px);
+  overflow: hidden;
+}

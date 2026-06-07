@@ -1,0 +1,20 @@
+.okr-tab {
+  display: flex;
+  flex-direction: column;
+}
+
+.okr-header {
+  margin-bottom: 1rem;
+}
+
+.okr-header h2 {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.okr-header p {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}

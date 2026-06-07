@@ -1,0 +1,38 @@
+.upcoming-events {
+  border-top: 1px solid var(--color-border-tertiary);
+  padding-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.events-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  margin-bottom: 1rem;
+  margin: 0 0 1rem 0;
+}
+
+.events-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.event-card {
+  background: var(--color-background-secondary);
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 12px;
+}
+
+.event-title {
+  font-weight: 500;
+  color: var(--color-text-primary);
+  margin-bottom: 2px;
+}
+
+.event-time {
+  color: var(--color-text-secondary);
+  font-size: 11px;
+}

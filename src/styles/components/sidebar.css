@@ -1,0 +1,10 @@
+.sidebar {
+  width: 280px;
+  background: var(--color-background-primary);
+  border-left: 1px solid var(--color-border-tertiary);
+  padding: 1.5rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
